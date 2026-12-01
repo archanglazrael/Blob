@@ -162,7 +162,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 615519360}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: point A
   m_TagString: Untagged
   m_Icon: {fileID: -5397416234189338067, guid: 0000000000000000d000000000000000, type: 0}
@@ -178,7 +178,7 @@ Transform:
   m_GameObject: {fileID: 615519359}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -39.738194, y: -19.53915, z: 0}
+  m_LocalPosition: {x: -40, y: -20, z: 0}
   m_LocalScale: {x: 5.446575, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -233,7 +233,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
   pointA: {fileID: 615519360}
   pointB: {fileID: 2088838639}
-  moveSpeed: 4.5
+  moveSpeed: 2.5
 --- !u!251 &644053092
 PlatformEffector2D:
   m_ObjectHideFlags: 0
@@ -367,6 +367,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3498780433225419955, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+      propertyPath: orthographic size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3757649141584709047, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+      propertyPath: Lens.OrthographicSize
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 5370735744531051877, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       propertyPath: m_Name
       value: Player
@@ -596,7 +604,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2088838639}
-  m_Layer: 3
+  m_Layer: 0
   m_Name: point B
   m_TagString: Untagged
   m_Icon: {fileID: 7174288486110832750, guid: 0000000000000000d000000000000000, type: 0}
@@ -612,7 +620,7 @@ Transform:
   m_GameObject: {fileID: 2088838638}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -49.874268, y: -19.62915, z: 0}
+  m_LocalPosition: {x: -50, y: -20, z: 0}
   m_LocalScale: {x: 5.446575, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
