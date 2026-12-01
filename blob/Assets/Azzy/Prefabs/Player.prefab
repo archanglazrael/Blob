@@ -477,10 +477,11 @@ MonoBehaviour:
   groundAcceleration: 29
   jumpingPower: 12
   jumpCount: 1
-  placeholder: 0
+  final_placeholder_real: 0
   dashPower: 40
   dashingTime: 0.3
   dashingCooldown: 0
+  _animator: {fileID: 2456619503511608870}
   groundCheckOffset: {x: 0, y: -0.15}
   groundCheckRadius: 0.29
   groundLayer:

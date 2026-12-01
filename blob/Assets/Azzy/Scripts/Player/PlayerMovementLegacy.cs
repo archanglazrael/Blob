@@ -5,7 +5,7 @@ using Unity.VisualScripting;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 using UnityEngine.Rendering;
-[RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
+[RequireComponent(typeof(Rigidbody2D),typeof(Animator), typeof(BoxCollider2D))]
 
 [RequireComponent(typeof(SpriteRenderer))]
 public class PlayerMovement : MonoBehaviour
@@ -22,13 +22,14 @@ public class PlayerMovement : MonoBehaviour
     //[SerializeField] private float jumpDelay = 2;
     private bool isFacingRight = false;
     private int currentJumpCount;
-    public float placeholder;
+    public float final_placeholder_real;
 
     [Header("Dash Stats")]
     [SerializeField] private float dashPower;
     [SerializeField] private float dashingTime;
     [SerializeField] private float dashingCooldown;
     //[SerializeField] public int dashCharges = 1;
+    private Animator _animator;
     private bool canDash = true;
     private bool isDashing = false;
     private Rigidbody2D rb;
@@ -50,6 +51,7 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         sprite = GetComponent<SpriteRenderer>();
+        _animator = GetComponent<Animator>();
 
         currentJumpCount = jumpCount;
     }
@@ -127,6 +129,14 @@ public class PlayerMovement : MonoBehaviour
 
         canDash = false;
         isDashing = true;
+        if (IsGrounded())
+            _animator.SetBool("IsDashing", true);
+        else
+        {
+            _animator.SetBool("IsInAir", true);
+            _animator.SetBool("IsDashing", true);
+            _animator.SetBool("IsGrounded", false);
+        }
         //dashCharges--;
         float originalGravity = rb.gravityScale;
         rb.gravityScale = 0f;
@@ -136,6 +146,15 @@ public class PlayerMovement : MonoBehaviour
         yield return new WaitForSeconds(dashingTime);
         rb.gravityScale = originalGravity;
         isDashing = false;
+        if (IsGrounded())
+            _animator.SetBool("IsDashing", false);
+        else
+        {
+            _animator.SetBool("IsInAir", false);
+            _animator.SetBool("IsDashing", false);
+            _animator.SetBool("IsGrounded", true);
+        }
+
         yield return new WaitForSeconds(dashingCooldown);
         while (!canDash)
         {
@@ -155,7 +174,7 @@ public class PlayerMovement : MonoBehaviour
     private void FixedUpdate()
     {
         if (isDashing) return;
-        rb.AddForceX(horizontal * (IsGrounded() ? groundAcceleration : placeholder));
+        rb.AddForceX(horizontal * (IsGrounded() ? groundAcceleration : final_placeholder_real));
 
 
         if (IsGrounded())
