@@ -4,6 +4,10 @@
 TagManager:
   serializedVersion: 3
   tags:
+<<<<<<< HEAD
+=======
+  - Wall
+>>>>>>> b3fe5638fdf5ceda98370942f0d5bad37b76256b
   - Ground
   layers:
   - Default
