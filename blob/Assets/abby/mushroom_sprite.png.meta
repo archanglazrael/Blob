@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: b33d504fa95d98f418ffd4c8fafbc80d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3099417627711092882
+    second: mushroom_sprite_0
+  - first:
+      213: 5645870848930712705
+    second: mushroom_sprite_1
+  - first:
+      213: -5599456061933328626
+    second: mushroom_sprite_2
+  - first:
+      213: 8182827841715023593
+    second: mushroom_sprite_3
+  - first:
+      213: -756382144405652481
+    second: mushroom_sprite_4
+  - first:
+      213: -6141682809553060080
+    second: mushroom_sprite_5
+  - first:
+      213: -4356736860301678806
+    second: mushroom_sprite_6
+  - first:
+      213: -269654665593178490
+    second: mushroom_sprite_7
+  - first:
+      213: -8010480568496246923
+    second: mushroom_sprite_8
+  - first:
+      213: 8951148291734116099
+    second: mushroom_sprite_9
+  - first:
+      213: 6008375419182373056
+    second: mushroom_sprite_10
+  - first:
+      213: -8728894520855832885
+    second: mushroom_sprite_11
+  - first:
+      213: -2724002093642088932
+    second: mushroom_sprite_12
+  - first:
+      213: -8638054822803206024
+    second: mushroom_sprite_13
+  - first:
+      213: -2481734540521587533
+    second: mushroom_sprite_14
+  - first:
+      213: -1647382478987797363
+    second: mushroom_sprite_15
+  - first:
+      213: 5650828710444739684
+    second: mushroom_sprite_16
+  - first:
+      213: 196013167387484996
+    second: mushroom_sprite_17
+  - first:
+      213: -5027706731644787024
+    second: mushroom_sprite_18
+  - first:
+      213: 3649800882917029398
+    second: mushroom_sprite_19
+  - first:
+      213: 9216778613309817925
+    second: mushroom_sprite_20
+  - first:
+      213: -1958593593241454847
+    second: mushroom_sprite_21
+  - first:
+      213: 1035957056620061505
+    second: mushroom_sprite_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mushroom_sprite_0
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 639
+        width: 122
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298bd4639e7530b20800000000000000
+      internalID: 3099417627711092882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_1
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 639
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c8f3ebf992a5e40800000000000000
+      internalID: 5645870848930712705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_2
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 639
+        width: 122
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e076e0df06cba42b0800000000000000
+      internalID: -5599456061933328626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_3
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 579
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eea99b419e3f8170800000000000000
+      internalID: 8182827841715023593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_4
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 579
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbb048727ac085f0800000000000000
+      internalID: -756382144405652481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_5
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 559
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f7775560c54caa0800000000000000
+      internalID: -6141682809553060080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_6
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 529
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a272ed598e2c983c0800000000000000
+      internalID: -4356736860301678806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_7
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 539
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686ba45a28ef14cf0800000000000000
+      internalID: -269654665593178490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_8
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 529
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fac924d5e05d090800000000000000
+      internalID: -8010480568496246923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_9
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 539
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30718a432fdd83c70800000000000000
+      internalID: 8951148291734116099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_10
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 509
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8dd892c99026350800000000000000
+      internalID: 6008375419182373056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_11
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 509
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6d8825eacbcd680800000000000000
+      internalID: -8728894520855832885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_12
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 509
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1efa093786623ad0800000000000000
+      internalID: -2724002093642088932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_13
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 489
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8701770b7e67f1880800000000000000
+      internalID: -8638054822803206024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_14
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 479
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcb46d859b1f8dd0800000000000000
+      internalID: -2481734540521587533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_15
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 429
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cdab21d525329e0800000000000000
+      internalID: -1647382478987797363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 319
+        width: 122
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c23a4d5c6cb6e40800000000000000
+      internalID: 5650828710444739684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_17
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 439
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4432e6defe068b200800000000000000
+      internalID: 196013167387484996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_18
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 429
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6e8719d5ff93ab0800000000000000
+      internalID: -5027706731644787024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_19
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 319
+        width: 122
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6163d27c092b6a230800000000000000
+      internalID: 3649800882917029398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_20
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 439
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544cfb3f05398ef70800000000000000
+      internalID: 9216778613309817925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_21
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 319
+        width: 122
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107bc77018da1d4e0800000000000000
+      internalID: -1958593593241454847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom_sprite_22
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 0
+        width: 122
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143e56a4475706e00800000000000000
+      internalID: 1035957056620061505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mushroom_sprite_0: 3099417627711092882
+      mushroom_sprite_1: 5645870848930712705
+      mushroom_sprite_10: 6008375419182373056
+      mushroom_sprite_11: -8728894520855832885
+      mushroom_sprite_12: -2724002093642088932
+      mushroom_sprite_13: -8638054822803206024
+      mushroom_sprite_14: -2481734540521587533
+      mushroom_sprite_15: -1647382478987797363
+      mushroom_sprite_16: 5650828710444739684
+      mushroom_sprite_17: 196013167387484996
+      mushroom_sprite_18: -5027706731644787024
+      mushroom_sprite_19: 3649800882917029398
+      mushroom_sprite_2: -5599456061933328626
+      mushroom_sprite_20: 9216778613309817925
+      mushroom_sprite_21: -1958593593241454847
+      mushroom_sprite_22: 1035957056620061505
+      mushroom_sprite_3: 8182827841715023593
+      mushroom_sprite_4: -756382144405652481
+      mushroom_sprite_5: -6141682809553060080
+      mushroom_sprite_6: -4356736860301678806
+      mushroom_sprite_7: -269654665593178490
+      mushroom_sprite_8: -8010480568496246923
+      mushroom_sprite_9: 8951148291734116099
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
