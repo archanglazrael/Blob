@@ -429,6 +429,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OpenDaDoor
   door: {fileID: 1264697794}
+  daDoor: {fileID: 1264697793}
 --- !u!212 &495072589
 SpriteRenderer:
   serializedVersion: 3
@@ -550,6 +551,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.5}
   m_EdgeRadius: 0
+--- !u!198 &561587741 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4517791077684181859, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+  m_PrefabInstance: {fileID: 7273011683804153884}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &761099927 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3223943003077626856, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+  m_PrefabInstance: {fileID: 7273011683804153884}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &814859586
 GameObject:
   m_ObjectHideFlags: 0
@@ -883,11 +894,11 @@ PrefabInstance:
     - target: {fileID: 7767121316232073653, guid: 87b7da0ce8e7e7345b88bbd0638d6325, type: 3}
       propertyPath: DIE
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 561587741}
     - target: {fileID: 7767121316232073653, guid: 87b7da0ce8e7e7345b88bbd0638d6325, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 761099927}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -908,6 +919,18 @@ PrefabInstance:
     - target: {fileID: 3498780433225419955, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       propertyPath: orthographic size
       value: 3.06
+      objectReference: {fileID: 0}
+    - target: {fileID: 4517791077684181859, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.b
+      value: 0.20392159
+      objectReference: {fileID: 0}
+    - target: {fileID: 4517791077684181859, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.g
+      value: 0.93725497
+      objectReference: {fileID: 0}
+    - target: {fileID: 4517791077684181859, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.r
+      value: 0.627451
       objectReference: {fileID: 0}
     - target: {fileID: 4606704237901752477, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       propertyPath: m_Sprite

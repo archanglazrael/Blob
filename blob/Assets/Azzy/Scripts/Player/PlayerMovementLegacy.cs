@@ -73,13 +73,13 @@ public class PlayerMovement : MonoBehaviour
         else if (Input.GetButtonDown("Jump") && (!IsGrounded() && !IsOnWall()) && !isDashing && CanJump)
         {
             currentJumpCount--;
-            Debug.Log("-jump");
+            //Debug.Log("-jump");
             rb.linearVelocityY = jumpingPower;
         }
 
         if (IsGrounded())
         {
-            Debug.Log("great oogily boogily");
+            //Debug.Log("great oogily boogily");
             currentJumpCount = jumpCount;
 
         }
