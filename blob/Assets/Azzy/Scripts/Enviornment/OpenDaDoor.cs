@@ -3,6 +3,7 @@ using UnityEngine;
 public class OpenDaDoor : MonoBehaviour
 {
     public Collider2D door;
+    public GameObject daDoor;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -19,12 +20,14 @@ public class OpenDaDoor : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            door.enabled = false;
+            
             DESTORYALLHUMANS();
         }
     }
     private void DESTORYALLHUMANS()
-    {
+    {   
+        Destroy(daDoor);
         Destroy(this.gameObject);
+        
     }
 }
