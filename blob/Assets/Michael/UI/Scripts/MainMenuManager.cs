@@ -118,7 +118,7 @@ public class MainMenuManager : MonoBehaviour
     }
     public void StartClicked()
     {
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene("Level 1");
     }
     public void CreditsClicked()
     {
