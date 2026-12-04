@@ -1,6 +1,7 @@
 using System.Collections;
 using Unity.Cinemachine;
 using UnityEngine;
+using UnityEngine.UI;
 
 [RequireComponent(typeof(SpriteRenderer))]
 [RequireComponent(typeof(BoxCollider2D))]
@@ -11,6 +12,7 @@ public class OpenDaDoor : MonoBehaviour
 
     private SpriteRenderer SR;
     private BoxCollider2D Col;
+    public Image crystal;
 
     private void Awake()
     {
@@ -36,5 +38,7 @@ public class OpenDaDoor : MonoBehaviour
     {
         SR.enabled = false;
         Col.enabled = false;
+        crystal.enabled = true;
     }
+
 }
