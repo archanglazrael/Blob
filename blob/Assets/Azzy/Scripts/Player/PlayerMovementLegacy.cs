@@ -52,7 +52,8 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         sprite = GetComponent<SpriteRenderer>();
         _animator = GetComponent<Animator>();
-
+        _animator.SetBool("IsGrounded", true);
+        _animator.SetBool("IsInAir", false);
         currentJumpCount = jumpCount;
     }
 
@@ -64,6 +65,9 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetButtonDown("Jump") && IsGrounded() && !isDashing && CanJump)
         {
             rb.linearVelocityY = jumpingPower;
+            _animator.SetBool("IsGrounded", false);
+            _animator.SetBool("IsInAir", true);
+
         }
         else if (Input.GetButtonDown("Jump") && IsOnWall() && !isDashing && CanJump)
         {
