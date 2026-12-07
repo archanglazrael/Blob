@@ -53,7 +53,6 @@ public class PlayerMovement : MonoBehaviour
         sprite = GetComponent<SpriteRenderer>();
         _animator = GetComponent<Animator>();
         _animator.SetBool("IsGrounded", true);
-        _animator.SetBool("IsInAir", false);
         currentJumpCount = jumpCount;
     }
 
@@ -184,6 +183,7 @@ public class PlayerMovement : MonoBehaviour
         if (IsGrounded())
         {
             rb.linearVelocityX = Mathf.Clamp(rb.linearVelocityX, -topGroundSpeed, topGroundSpeed);
+           
 
         }
         else
@@ -196,6 +196,7 @@ public class PlayerMovement : MonoBehaviour
     public bool IsGrounded()
     {
         return Physics2D.OverlapCircle(transform.position + (Vector3)groundCheckOffset, groundCheckRadius, groundLayer);
+        
     }
 
 
