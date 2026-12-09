@@ -84,7 +84,8 @@ public class PlayerMovement : MonoBehaviour
         {
             //Debug.Log("great oogily boogily");
             currentJumpCount = jumpCount;
-
+            _animator.SetBool("IsGrounded", true);
+            _animator.SetBool("IsInAir", false);
         }
 
 
