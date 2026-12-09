@@ -10,7 +10,7 @@ using UnityEngine.Rendering;
 [RequireComponent(typeof(SpriteRenderer))]
 public class PlayerMovement : MonoBehaviour
 {
-
+    //stats for movement
     private float horizontal;
     [Header("Movement Stats")]
     [SerializeField] public float aerialSpeed = 15f;
@@ -24,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
     private int currentJumpCount;
     public float final_placeholder_real;
 
+    //stats for the Dash
     [Header("Dash Stats")]
     [SerializeField] private float dashPower;
     [SerializeField] private float dashingTime;
@@ -39,10 +40,12 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float groundCheckRadius;
     [SerializeField] private LayerMask groundLayer;
 
-
+    //wall check stuffs
     [Header("Wall Check")]
     [SerializeField] private Vector2 wallCheckOffset1;
     [SerializeField] private float wallCheckRadius1;
+
+    
 
     private bool CanJump => currentJumpCount > 0;
 
@@ -54,6 +57,7 @@ public class PlayerMovement : MonoBehaviour
         _animator = GetComponent<Animator>();
         _animator.SetBool("IsGrounded", true);
         currentJumpCount = jumpCount;
+        
     }
 
     // Update is called once per frame
@@ -61,6 +65,7 @@ public class PlayerMovement : MonoBehaviour
     {
         horizontal = Input.GetAxisRaw("Horizontal");
 
+        //ground jump
         if (Input.GetButtonDown("Jump") && IsGrounded() && !isDashing && CanJump)
         {
             rb.linearVelocityY = jumpingPower;
@@ -68,11 +73,13 @@ public class PlayerMovement : MonoBehaviour
             _animator.SetBool("IsInAir", true);
 
         }
+        //wall jump
         else if (Input.GetButtonDown("Jump") && IsOnWall() && !isDashing && CanJump)
         {
             rb.linearVelocityY = jumpingPower;
 
         }
+        //double jump
         else if (Input.GetButtonDown("Jump") && (!IsGrounded() && !IsOnWall()) && !isDashing && CanJump)
         {
             currentJumpCount--;
@@ -80,6 +87,7 @@ public class PlayerMovement : MonoBehaviour
             rb.linearVelocityY = jumpingPower;
         }
 
+        //ground check
         if (IsGrounded())
         {
             //Debug.Log("great oogily boogily");
@@ -89,7 +97,7 @@ public class PlayerMovement : MonoBehaviour
         }
 
 
-
+        //dash
         if (Input.GetKeyDown(KeyCode.LeftShift) && canDash && !isDashing)
         {
 
@@ -99,34 +107,14 @@ public class PlayerMovement : MonoBehaviour
     }
 
 
-    //IEnumerator JumpTime()
-    //{
-    //    if ((currentJumpCount > 0) && !IsGrounded() && !IsOnWall())
-    //    {
-    //        yield return new WaitForSeconds(jumpDelay);
-    //        if (currentJumpCount <= 0 && jumpDelay > 0)
-    //        {
-    //            canJump = true;
-    //        }
-    //        else
-    //        {
-    //            canJump = false;
-
-    //        }
-    //        if (jumpDelay = 0)
-    //        {
-
-    //        }
-
-    //    }
-
-
-    //}
-
+   
+    //flips sprite
     private float getDirection()
     {
         return sprite.flipX ? 1f : -1f;
     }
+
+    //dash coroutine
     private IEnumerator Dash()
     {
         bool airDash = !IsGrounded();
@@ -167,16 +155,13 @@ public class PlayerMovement : MonoBehaviour
 
             yield return null;
         }
-
-
-        //if (!airDash)
-        //{
-        //dashCharges++;
-        //} 
+ 
     }
 
+    //controls the movement
     private void FixedUpdate()
     {
+        //when on ground, you are accelerated by groundAcceleration up to a max speed of topGroundSpeed
         if (isDashing) return;
         rb.AddForceX(horizontal * (IsGrounded() ? groundAcceleration : final_placeholder_real));
 
@@ -187,6 +172,7 @@ public class PlayerMovement : MonoBehaviour
            
 
         }
+        //when in air, this sets your velocity to the max value instantly with no friction
         else
         {
             rb.linearVelocityX = horizontal * aerialSpeed;
@@ -194,6 +180,7 @@ public class PlayerMovement : MonoBehaviour
 
     }
 
+    //ground check bool
     public bool IsGrounded()
     {
         return Physics2D.OverlapCircle(transform.position + (Vector3)groundCheckOffset, groundCheckRadius, groundLayer);
@@ -201,8 +188,8 @@ public class PlayerMovement : MonoBehaviour
     }
 
 
-
-    private bool IsOnWall()
+    //wall check bool
+    public bool IsOnWall()
     {
         if (Physics2D.OverlapCircle(transform.position + (Vector3)wallCheckOffset1, wallCheckRadius1, groundLayer) || Physics2D.OverlapCircle(transform.position - (Vector3)wallCheckOffset1, wallCheckRadius1, groundLayer))
         {
@@ -215,6 +202,7 @@ public class PlayerMovement : MonoBehaviour
 
     }
 
+    //flips left and right
     private void Flip()
     {
         if (isFacingRight && horizontal < 0f || !isFacingRight && horizontal > 0f)
