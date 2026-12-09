@@ -119,9 +119,9 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!198 &158579236 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 8661227614511129212, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+--- !u!1 &204507647 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3223943003077626856, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
   m_PrefabInstance: {fileID: 1862059607}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &234577848
@@ -16570,9 +16570,14 @@ TilemapCollider2D:
   m_MaximumTileChangeCount: 1000
   m_ExtrusionFactor: 0
   m_UseDelaunayMesh: 1
---- !u!4 &288054441 stripped
+--- !u!4 &316400417 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 4864725501600639484, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+  m_CorrespondingSourceObject: {fileID: 7563320708081253106, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+  m_PrefabInstance: {fileID: 1862059607}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &920101571 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4517791077684181859, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
   m_PrefabInstance: {fileID: 1862059607}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1280982870
@@ -16643,10 +16648,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00f40d70115fde645a89647b89d5a44c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
-  player: {fileID: 1880049349}
+  player: {fileID: 204507647}
   respawnPoint: {fileID: 6918157640103980919}
   afterDeathCooldown: 1
-  DIE: {fileID: 158579236}
+  DIE: {fileID: 920101571}
 --- !u!212 &1280982873
 SpriteRenderer:
   serializedVersion: 3
@@ -16790,10 +16795,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00f40d70115fde645a89647b89d5a44c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
-  player: {fileID: 1880049349}
+  player: {fileID: 204507647}
   respawnPoint: {fileID: 6918157640103980919}
   afterDeathCooldown: 1
-  DIE: {fileID: 158579236}
+  DIE: {fileID: 920101571}
 --- !u!212 &1618749778
 SpriteRenderer:
   serializedVersion: 3
@@ -16895,11 +16900,11 @@ Transform:
   m_GameObject: {fileID: 1763783969}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 12.75839}
-  m_LocalScale: {x: 1.1598537, y: 1.1598537, z: 1.1598537}
+  m_LocalPosition: {x: 0, y: -0.99747413, z: 24.797863}
+  m_LocalScale: {x: 1.3452607, y: 1.3452607, z: 1.3452607}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 288054441}
+  m_Father: {fileID: 316400417}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1763783971
 SpriteRenderer:
@@ -17060,16 +17065,11 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 4864725501600639484, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 7563320708081253106, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1763783970}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
---- !u!1 &1880049349 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5370735744531051877, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
-  m_PrefabInstance: {fileID: 1862059607}
-  m_PrefabAsset: {fileID: 0}
 --- !u!212 &571867737600602918
 SpriteRenderer:
   serializedVersion: 3
@@ -17157,10 +17157,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00f40d70115fde645a89647b89d5a44c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
-  player: {fileID: 1880049349}
+  player: {fileID: 204507647}
   respawnPoint: {fileID: 6918157640103980919}
   afterDeathCooldown: 1
-  DIE: {fileID: 158579236}
+  DIE: {fileID: 920101571}
 --- !u!1 &5080822887327139895
 GameObject:
   m_ObjectHideFlags: 0
