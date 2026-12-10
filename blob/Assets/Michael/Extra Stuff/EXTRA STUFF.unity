@@ -153,6 +153,8 @@ PlayableDirector:
   m_SceneBindings:
   - key: {fileID: -7014436898791690012, guid: 4eedffca8afb0014f85fcddd3818c119, type: 2}
     value: {fileID: 1531098947}
+  - key: {fileID: -3554554869044814419, guid: 4eedffca8afb0014f85fcddd3818c119, type: 2}
+    value: {fileID: 1531098946}
   m_ExposedReferences:
     m_References: []
 --- !u!4 &335412343
@@ -279,7 +281,7 @@ Transform:
   m_GameObject: {fileID: 689041322}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.75, y: 9.45, z: 0}
+  m_LocalPosition: {x: -23.1, y: 12.12, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -613,7 +615,7 @@ Transform:
   m_GameObject: {fileID: 1531098946}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.07, y: 1.22, z: 0}
+  m_LocalPosition: {x: 0.2, y: 3.013, z: 0}
   m_LocalScale: {x: 8.4688, y: 8.4688, z: 8.4688}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -667,11 +669,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5824767186203373507, guid: 95c242901ab45f34a966dc61bb8cca62, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 42.75365
+      value: 18.9
       objectReference: {fileID: 0}
     - target: {fileID: 5824767186203373507, guid: 95c242901ab45f34a966dc61bb8cca62, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 21.31915
+      value: 24.6
       objectReference: {fileID: 0}
     - target: {fileID: 5824767186203373507, guid: 95c242901ab45f34a966dc61bb8cca62, type: 3}
       propertyPath: m_LocalPosition.z
@@ -737,6 +739,10 @@ PrefabInstance:
     - target: {fileID: 3223943003077626856, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 3431093438467928157, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6367656156273125439, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       propertyPath: m_LocalPosition.x
