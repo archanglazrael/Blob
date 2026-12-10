@@ -5,7 +5,7 @@ public class PlayerCollisionBox : MonoBehaviour
 {
     public PlayerMovement pm;
     private BoxCollider2D collider;
-    public Vector2 defaultCollisionBox;
+    private Vector2 defaultCollisionBox;
     public Vector2 wallCollisionBox;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
