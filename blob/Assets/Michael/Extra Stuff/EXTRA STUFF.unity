@@ -170,11 +170,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &624594373 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3223943003077626856, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
-  m_PrefabInstance: {fileID: 4196253789584270190}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &689041322
 GameObject:
   m_ObjectHideFlags: 0
@@ -624,11 +619,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!198 &1809298673 stripped
-ParticleSystem:
-  m_CorrespondingSourceObject: {fileID: 4517791077684181859, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
-  m_PrefabInstance: {fileID: 4196253789584270190}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &804326041395008830
 GameObject:
   m_ObjectHideFlags: 0
@@ -805,10 +795,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00f40d70115fde645a89647b89d5a44c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
-  player: {fileID: 624594373}
+  player: {fileID: 0}
   respawnPoint: {fileID: 2271070529114308105}
   afterDeathCooldown: 1
-  DIE: {fileID: 1809298673}
+  DIE: {fileID: 0}
 --- !u!4 &6248954400460711173
 Transform:
   m_ObjectHideFlags: 0
