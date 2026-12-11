@@ -19,6 +19,7 @@ public class OpenDaDoor : MonoBehaviour
         SR = GetComponent<SpriteRenderer>();
         Col = GetComponent<BoxCollider2D>();
         crystal.enabled = false;
+        Col.isTrigger = true;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
