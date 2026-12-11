@@ -4,6 +4,7 @@ using System.Runtime.CompilerServices;
 using Unity.VisualScripting;
 using UnityEditor.Experimental.GraphView;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 [RequireComponent(typeof(Rigidbody2D),typeof(Animator), typeof(BoxCollider2D))]
 
@@ -22,6 +23,7 @@ public class PlayerMovement : MonoBehaviour
     //[SerializeField] private float jumpDelay = 2;
     private bool isFacingRight = false;
     private int currentJumpCount;
+    //if you delete this, everything breaks. trust me, dont delete it
     public float final_placeholder_real;
 
     //stats for the Dash
@@ -45,8 +47,6 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Vector2 wallCheckOffset1;
     [SerializeField] private float wallCheckRadius1;
 
-    
-
     private bool CanJump => currentJumpCount > 0;
 
 
@@ -63,30 +63,6 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        horizontal = Input.GetAxisRaw("Horizontal");
-
-        //ground jump
-        if (Input.GetButtonDown("Jump") && IsGrounded() && !isDashing && CanJump)
-        {
-            rb.linearVelocityY = jumpingPower;
-            _animator.SetBool("IsGrounded", false);
-            _animator.SetBool("IsInAir", true);
-
-        }
-        //wall jump
-        else if (Input.GetButtonDown("Jump") && IsOnWall() && !isDashing && CanJump)
-        {
-            rb.linearVelocityY = jumpingPower;
-
-        }
-        //double jump
-        else if (Input.GetButtonDown("Jump") && (!IsGrounded() && !IsOnWall()) && !isDashing && CanJump)
-        {
-            currentJumpCount--;
-            //Debug.Log("-jump");
-            rb.linearVelocityY = jumpingPower;
-        }
-
         //ground check
         if (IsGrounded())
         {
@@ -96,17 +72,55 @@ public class PlayerMovement : MonoBehaviour
             _animator.SetBool("IsInAir", false);
         }
 
+        Flip();
+    }
+
+    public void Move(InputAction.CallbackContext ctx)
+    {
+        horizontal = ctx.ReadValue<Vector2>().x;
+
+    }
+
+    public void Jump(InputAction.CallbackContext ctx)
+    {
+        if (!ctx.started)
+            return;
+
+        //ground jump
+        if (IsGrounded() && !isDashing && CanJump)
+        {
+            rb.linearVelocityY = jumpingPower;
+            _animator.SetBool("IsGrounded", false);
+            _animator.SetBool("IsInAir", true);
+
+        }
+        //wall jump
+        else if (IsOnWall() && !isDashing && CanJump)
+        {
+            rb.linearVelocityY = jumpingPower;
+
+        }
+        //double jump
+        else if ((!IsGrounded() && !IsOnWall()) && !isDashing && CanJump)
+        {
+            currentJumpCount--;
+            //Debug.Log("-jump");
+            rb.linearVelocityY = jumpingPower;
+        }
+    }
+
+    public void Dash(InputAction.CallbackContext ctx)
+    {
+        if (!ctx.performed)
+            return;
 
         //dash
-        if (Input.GetKeyDown(KeyCode.LeftShift) && canDash && !isDashing)
+        if (canDash && !isDashing)
         {
 
             StartCoroutine(Dash());
         }
-        Flip();
     }
-
-
    
     //flips sprite
     private float getDirection()
