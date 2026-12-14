@@ -71,6 +71,10 @@ public class PlayerMovement : MonoBehaviour
             _animator.SetBool("IsGrounded", true);
             _animator.SetBool("IsInAir", false);
         }
+        else if (IsOnWall())
+        {
+
+        }
 
         Flip();
     }

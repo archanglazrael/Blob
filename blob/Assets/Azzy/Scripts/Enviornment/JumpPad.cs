@@ -1,15 +1,15 @@
 using UnityEngine;
 
+[RequireComponent(typeof (BoxCollider2D))]
 public class JumpPad : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private BoxCollider2D Col;
+    private void Start()
     {
-        
+        Col = GetComponent<BoxCollider2D>();
     }
 
-    // Update is called once per frame
-    void Update()
+    void OnCollisionEnter2D(Collision2D collision)
     {
         
     }
