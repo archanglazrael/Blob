@@ -1,10 +1,5 @@
-using System;
 using System.Collections;
-using System.Runtime.CompilerServices;
-using Unity.VisualScripting;
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
-using UnityEngine.Rendering;
 [RequireComponent(typeof(Rigidbody2D),typeof(Animator), typeof(BoxCollider2D))]
 
 [RequireComponent(typeof(SpriteRenderer))]
@@ -23,7 +18,7 @@ public class PlayerMovement : MonoBehaviour
     private bool isFacingRight = false;
     private int currentJumpCount;
     public float final_placeholder_real;
-
+    
     //stats for the Dash
     [Header("Dash Stats")]
     [SerializeField] private float dashPower;
