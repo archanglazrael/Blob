@@ -4,13 +4,25 @@ using UnityEngine;
 public class JumpPad : MonoBehaviour
 {
     private BoxCollider2D Col;
+    public float fORCE = 20000000000f;
     private void Start()
     {
         Col = GetComponent<BoxCollider2D>();
     }
-
+    void DIE()
+    {
+        Application.Quit();
+    }
     void OnCollisionEnter2D(Collision2D collision)
     {
-        
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            Rigidbody2D rb = collision.gameObject.GetComponent<Rigidbody2D>();
+            rb.AddForceY(fORCE, ForceMode2D.Impulse);
+        }
+        else
+        {
+            DIE();
+        }
     }
 }
