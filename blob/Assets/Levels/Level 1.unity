@@ -314,7 +314,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &82250865
 CapsuleCollider2D:
@@ -366,7 +366,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &82250867
@@ -513,7 +513,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &98689372
@@ -608,7 +608,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &101011107
 CapsuleCollider2D:
@@ -660,7 +660,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &101011109
@@ -755,7 +755,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &118093495
 CapsuleCollider2D:
@@ -807,7 +807,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &118093497
@@ -954,7 +954,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &136500711
@@ -1049,7 +1049,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &137880437
 CapsuleCollider2D:
@@ -1101,7 +1101,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &137880439
@@ -35265,7 +35265,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &180036168
 CapsuleCollider2D:
@@ -35317,7 +35317,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &180036170
@@ -35469,7 +35469,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &207037763
@@ -35532,6 +35532,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &223227893
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 223227894}
+  m_Layer: 0
+  m_Name: Respawn Point 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &223227894
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 223227893}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -5.43, y: 20.61, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1995304161}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &234577848
 GameObject:
   m_ObjectHideFlags: 0
@@ -35773,7 +35804,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &272526610
 CapsuleCollider2D:
@@ -35825,7 +35856,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &272526612
@@ -35920,7 +35951,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &273687311
 CapsuleCollider2D:
@@ -35972,7 +36003,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &273687313
@@ -36119,7 +36150,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &275208970
@@ -253851,7 +253882,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &302078993
 CapsuleCollider2D:
@@ -253903,7 +253934,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &302078995
@@ -253998,7 +254029,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &313724021
 CapsuleCollider2D:
@@ -254050,7 +254081,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &313724023
@@ -254197,7 +254228,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &321643337
@@ -254344,7 +254375,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &325541345
@@ -254557,7 +254588,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &371411787
 CapsuleCollider2D:
@@ -254609,7 +254640,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &371411789
@@ -254919,7 +254950,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &402919200
@@ -255014,7 +255045,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &445036008
 CapsuleCollider2D:
@@ -255066,7 +255097,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &445036010
@@ -255213,7 +255244,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &483333865
@@ -255308,7 +255339,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &500402568
 CapsuleCollider2D:
@@ -255360,7 +255391,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &500402570
@@ -255507,7 +255538,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &526748572
@@ -255654,7 +255685,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &540537686
@@ -255947,7 +255978,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &587568915
@@ -256094,7 +256125,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &611636736
@@ -256189,7 +256220,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &619430155
 CapsuleCollider2D:
@@ -256241,7 +256272,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &619430157
@@ -256388,7 +256419,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &624971451
@@ -256483,7 +256514,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &636631344
 CapsuleCollider2D:
@@ -256535,7 +256566,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &636631346
@@ -256682,7 +256713,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &645853109
@@ -256777,7 +256808,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &647124492
 CapsuleCollider2D:
@@ -256829,7 +256860,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &647124494
@@ -256924,7 +256955,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &648769901
 CapsuleCollider2D:
@@ -256976,7 +257007,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &648769903
@@ -257071,7 +257102,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &667640062
 CapsuleCollider2D:
@@ -257123,7 +257154,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &667640064
@@ -257376,7 +257407,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &714557256
 CapsuleCollider2D:
@@ -257428,7 +257459,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &714557258
@@ -257523,7 +257554,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &715505472
 CapsuleCollider2D:
@@ -257575,7 +257606,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &715505474
@@ -257670,7 +257701,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &732575672
 CapsuleCollider2D:
@@ -257722,7 +257753,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &732575674
@@ -257817,7 +257848,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &754000219
 CapsuleCollider2D:
@@ -257869,7 +257900,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &754000221
@@ -257964,7 +257995,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &768786310
 CapsuleCollider2D:
@@ -258016,7 +258047,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &768786312
@@ -258163,7 +258194,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &770361705
@@ -258310,7 +258341,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &771990711
@@ -258405,7 +258436,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &792881556
 CapsuleCollider2D:
@@ -258457,7 +258488,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &792881558
@@ -258787,7 +258818,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &831013431
@@ -258882,7 +258913,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &837798939
 CapsuleCollider2D:
@@ -258934,7 +258965,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &837798941
@@ -259081,7 +259112,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &840621981
@@ -259176,7 +259207,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &844909970
 CapsuleCollider2D:
@@ -259228,7 +259259,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &844909972
@@ -259441,7 +259472,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &902090776
 CapsuleCollider2D:
@@ -259493,7 +259524,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &902090778
@@ -259588,7 +259619,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &930420329
 CapsuleCollider2D:
@@ -259640,7 +259671,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &930420331
@@ -259735,7 +259766,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &949856481
 CapsuleCollider2D:
@@ -259787,7 +259818,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &949856483
@@ -260021,7 +260052,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &972201502
 CapsuleCollider2D:
@@ -260073,7 +260104,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &972201504
@@ -260260,7 +260291,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &991803460
 CapsuleCollider2D:
@@ -260312,7 +260343,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &991803462
@@ -260407,7 +260438,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &993407115
 CapsuleCollider2D:
@@ -260459,7 +260490,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &993407117
@@ -260606,7 +260637,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &998275264
@@ -260894,7 +260925,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1024194749
 CapsuleCollider2D:
@@ -260946,7 +260977,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1024194751
@@ -261041,7 +261072,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1036130879
 CapsuleCollider2D:
@@ -261093,7 +261124,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1036130881
@@ -261339,70 +261370,11 @@ Transform:
   - {fileID: 1002944527}
   - {fileID: 1119074683}
   - {fileID: 1812652148}
-  - {fileID: 1220453177}
-  - {fileID: 500402567}
-  - {fileID: 118093494}
-  - {fileID: 844909969}
-  - {fileID: 1357953302}
-  - {fileID: 1686095870}
-  - {fileID: 1540216228}
-  - {fileID: 1024194748}
-  - {fileID: 636631343}
-  - {fileID: 2145914036}
-  - {fileID: 1848709684}
-  - {fileID: 302078992}
-  - {fileID: 1594927643}
-  - {fileID: 273687310}
-  - {fileID: 667640061}
-  - {fileID: 1574044103}
-  - {fileID: 837798938}
-  - {fileID: 137880436}
-  - {fileID: 619430154}
-  - {fileID: 1585859305}
-  - {fileID: 2077775652}
-  - {fileID: 101011106}
-  - {fileID: 732575671}
-  - {fileID: 754000218}
-  - {fileID: 648769900}
-  - {fileID: 972201501}
-  - {fileID: 715505471}
-  - {fileID: 313724020}
-  - {fileID: 930420328}
-  - {fileID: 902090775}
-  - {fileID: 768786309}
-  - {fileID: 2069616390}
-  - {fileID: 2007933883}
-  - {fileID: 1479021789}
-  - {fileID: 991803459}
-  - {fileID: 371411786}
-  - {fileID: 445036007}
-  - {fileID: 272526609}
-  - {fileID: 1036130878}
-  - {fileID: 1749851324}
-  - {fileID: 993407114}
-  - {fileID: 1230799285}
-  - {fileID: 949856480}
-  - {fileID: 180036167}
+  - {fileID: 1876584920}
   - {fileID: 483333862}
   - {fileID: 1896987023}
   - {fileID: 402919197}
   - {fileID: 771990708}
-  - {fileID: 714557255}
-  - {fileID: 2057188726}
-  - {fileID: 1710029809}
-  - {fileID: 82250864}
-  - {fileID: 647124491}
-  - {fileID: 1996403130}
-  - {fileID: 1938531500}
-  - {fileID: 1504781869}
-  - {fileID: 1490099642}
-  - {fileID: 1143483145}
-  - {fileID: 1155385785}
-  - {fileID: 2028941775}
-  - {fileID: 1836983152}
-  - {fileID: 1695334197}
-  - {fileID: 792881555}
-  - {fileID: 1410872214}
   - {fileID: 1139137228}
   - {fileID: 1568047436}
   - {fileID: 1649057649}
@@ -261765,7 +261737,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1103267196
@@ -262059,7 +262031,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1139137231
@@ -262154,7 +262126,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1143483146
 CapsuleCollider2D:
@@ -262206,7 +262178,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1143483148
@@ -262301,7 +262273,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1155385786
 CapsuleCollider2D:
@@ -262353,7 +262325,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1155385788
@@ -262500,7 +262472,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1165232039
@@ -262595,7 +262567,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1220453178
 CapsuleCollider2D:
@@ -262647,7 +262619,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1220453180
@@ -262742,7 +262714,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1230799286
 CapsuleCollider2D:
@@ -262794,7 +262766,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1230799288
@@ -262941,7 +262913,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1247585506
@@ -263088,7 +263060,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1255115401
@@ -263183,7 +263155,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1357953303
 CapsuleCollider2D:
@@ -263235,7 +263207,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1357953305
@@ -263540,7 +263512,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1391721291
@@ -263635,7 +263607,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1410872215
 CapsuleCollider2D:
@@ -263687,7 +263659,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1410872217
@@ -263834,7 +263806,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1432762162
@@ -264056,7 +264028,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1479021790
 CapsuleCollider2D:
@@ -264108,7 +264080,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1479021792
@@ -264203,7 +264175,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1490099643
 CapsuleCollider2D:
@@ -264255,7 +264227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1490099645
@@ -264350,7 +264322,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1504781870
 CapsuleCollider2D:
@@ -264402,7 +264374,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1504781872
@@ -264644,7 +264616,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1540216229
 CapsuleCollider2D:
@@ -264696,7 +264668,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1540216231
@@ -264843,7 +264815,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1550559104
@@ -264990,7 +264962,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1568047439
@@ -265085,7 +265057,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1574044104
 CapsuleCollider2D:
@@ -265137,7 +265109,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1574044106
@@ -265232,7 +265204,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1585859306
 CapsuleCollider2D:
@@ -265284,7 +265256,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1585859308
@@ -265379,7 +265351,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1594927644
 CapsuleCollider2D:
@@ -265431,7 +265403,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1594927646
@@ -265578,7 +265550,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1640804313
@@ -265725,7 +265697,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1649057652
@@ -265820,7 +265792,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1686095871
 CapsuleCollider2D:
@@ -265872,7 +265844,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1686095873
@@ -265967,7 +265939,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1695334198
 CapsuleCollider2D:
@@ -266019,7 +265991,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1695334200
@@ -266114,7 +266086,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1710029810
 CapsuleCollider2D:
@@ -266166,7 +266138,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1710029812
@@ -266261,7 +266233,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1749851325
 CapsuleCollider2D:
@@ -266313,7 +266285,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1749851327
@@ -266841,7 +266813,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1814046061
@@ -266936,7 +266908,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1836983153
 CapsuleCollider2D:
@@ -266988,7 +266960,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1836983155
@@ -267083,7 +267055,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1848709685
 CapsuleCollider2D:
@@ -267135,7 +267107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1848709687
@@ -267400,7 +267372,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1868684838
@@ -267463,6 +267435,97 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1876584919
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1876584920}
+  m_Layer: 0
+  m_Name: Checkpoint 2 Obstacles
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1876584920
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1876584919}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1220453177}
+  - {fileID: 500402567}
+  - {fileID: 118093494}
+  - {fileID: 844909969}
+  - {fileID: 1357953302}
+  - {fileID: 1686095870}
+  - {fileID: 1540216228}
+  - {fileID: 1024194748}
+  - {fileID: 636631343}
+  - {fileID: 2145914036}
+  - {fileID: 1848709684}
+  - {fileID: 302078992}
+  - {fileID: 1594927643}
+  - {fileID: 273687310}
+  - {fileID: 667640061}
+  - {fileID: 1574044103}
+  - {fileID: 837798938}
+  - {fileID: 137880436}
+  - {fileID: 619430154}
+  - {fileID: 1585859305}
+  - {fileID: 2077775652}
+  - {fileID: 101011106}
+  - {fileID: 732575671}
+  - {fileID: 754000218}
+  - {fileID: 648769900}
+  - {fileID: 972201501}
+  - {fileID: 715505471}
+  - {fileID: 313724020}
+  - {fileID: 930420328}
+  - {fileID: 902090775}
+  - {fileID: 768786309}
+  - {fileID: 2069616390}
+  - {fileID: 2007933883}
+  - {fileID: 1479021789}
+  - {fileID: 991803459}
+  - {fileID: 371411786}
+  - {fileID: 445036007}
+  - {fileID: 272526609}
+  - {fileID: 1036130878}
+  - {fileID: 1749851324}
+  - {fileID: 993407114}
+  - {fileID: 1230799285}
+  - {fileID: 949856480}
+  - {fileID: 180036167}
+  - {fileID: 714557255}
+  - {fileID: 2057188726}
+  - {fileID: 1710029809}
+  - {fileID: 82250864}
+  - {fileID: 647124491}
+  - {fileID: 1996403130}
+  - {fileID: 1938531500}
+  - {fileID: 1504781869}
+  - {fileID: 1490099642}
+  - {fileID: 1143483145}
+  - {fileID: 1155385785}
+  - {fileID: 2028941775}
+  - {fileID: 1836983152}
+  - {fileID: 1695334197}
+  - {fileID: 792881555}
+  - {fileID: 1410872214}
+  m_Father: {fileID: 1041862711}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1884276528
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -267705,7 +267768,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1896987026
@@ -267800,7 +267863,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1938531501
 CapsuleCollider2D:
@@ -267852,7 +267915,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1938531503
@@ -267999,7 +268062,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1979505814
@@ -268062,6 +268125,39 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1995304160
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1995304161}
+  m_Layer: 0
+  m_Name: RespawnPoints
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1995304161
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1995304160}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6918157640103980919}
+  - {fileID: 223227894}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1996403129
 GameObject:
   m_ObjectHideFlags: 0
@@ -268094,7 +268190,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &1996403131
 CapsuleCollider2D:
@@ -268146,7 +268242,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &1996403133
@@ -268246,7 +268342,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &2007933884
 CapsuleCollider2D:
@@ -268298,7 +268394,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2007933886
@@ -268393,7 +268489,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &2028941776
 CapsuleCollider2D:
@@ -268445,7 +268541,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2028941778
@@ -268592,7 +268688,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2049539130
@@ -268687,7 +268783,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &2057188727
 CapsuleCollider2D:
@@ -268739,7 +268835,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2057188729
@@ -268834,7 +268930,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &2069616391
 CapsuleCollider2D:
@@ -268886,7 +268982,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2069616393
@@ -269179,7 +269275,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2076744055
@@ -269274,7 +269370,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &2077775653
 CapsuleCollider2D:
@@ -269326,7 +269422,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2077775655
@@ -269590,7 +269686,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2086193847
@@ -269737,7 +269833,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2097791533
@@ -269832,7 +269928,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1041862711}
+  m_Father: {fileID: 1876584920}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!70 &2145914037
 CapsuleCollider2D:
@@ -269884,7 +269980,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2145914039
@@ -270031,7 +270127,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 154686823534044083}
-  respawnPoint: {fileID: 6918157640103980919}
+  respawnPoint: {fileID: 223227894}
   afterDeathCooldown: 1
   DIE: {fileID: 8114176794344866067}
 --- !u!212 &2147365730
@@ -271168,12 +271264,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5080822887327139895}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1995304161}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &7823881521474989638
 Transform:
@@ -275984,7 +276080,7 @@ SceneRoots:
   - {fileID: 2721695933147207194}
   - {fileID: 234577850}
   - {fileID: 1041862711}
-  - {fileID: 6918157640103980919}
+  - {fileID: 1995304161}
   - {fileID: 1009480933}
   - {fileID: 979510734}
   - {fileID: 962205092}
