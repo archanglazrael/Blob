@@ -23,6 +23,10 @@ public class JumpPad : MonoBehaviour
         else
         {
             DIE();
+
+#if UNITY_EDITOR
+            UnityEditor.EditorApplication.ExitPlaymode();
+#endif
         }
     }
 }
