@@ -1,6 +1,8 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
-[RequireComponent(typeof(Rigidbody2D),typeof(Animator), typeof(BoxCollider2D))]
+using UnityEngine.InputSystem;
+[RequireComponent(typeof(Rigidbody2D), typeof(Animator), typeof(BoxCollider2D))]
 
 [RequireComponent(typeof(SpriteRenderer))]
 public class PlayerMovement : MonoBehaviour
@@ -17,8 +19,9 @@ public class PlayerMovement : MonoBehaviour
     //[SerializeField] private float jumpDelay = 2;
     private bool isFacingRight = false;
     private int currentJumpCount;
+    //if you delete this, everything breaks. trust me, dont delete it
     public float final_placeholder_real;
-    
+
     //stats for the Dash
     [Header("Dash Stats")]
     [SerializeField] private float dashPower;
@@ -40,8 +43,6 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Vector2 wallCheckOffset1;
     [SerializeField] private float wallCheckRadius1;
 
-    
-
     private bool CanJump => currentJumpCount > 0;
 
 
@@ -52,36 +53,12 @@ public class PlayerMovement : MonoBehaviour
         _animator = GetComponent<Animator>();
         _animator.SetBool("IsGrounded", true);
         currentJumpCount = jumpCount;
-        
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        horizontal = Input.GetAxisRaw("Horizontal");
-
-        //ground jump
-        if (Input.GetButtonDown("Jump") && IsGrounded() && !isDashing && CanJump)
-        {
-            rb.linearVelocityY = jumpingPower;
-            _animator.SetBool("IsGrounded", false);
-            _animator.SetBool("IsInAir", true);
-
-        }
-        //wall jump
-        else if (Input.GetButtonDown("Jump") && IsOnWall() && !isDashing && CanJump)
-        {
-            rb.linearVelocityY = jumpingPower;
-
-        }
-        //double jump
-        else if (Input.GetButtonDown("Jump") && (!IsGrounded() && !IsOnWall()) && !isDashing && CanJump)
-        {
-            currentJumpCount--;
-            //Debug.Log("-jump");
-            rb.linearVelocityY = jumpingPower;
-        }
-
         //ground check
         if (IsGrounded())
         {
@@ -89,24 +66,111 @@ public class PlayerMovement : MonoBehaviour
             currentJumpCount = jumpCount;
             _animator.SetBool("IsGrounded", true);
             _animator.SetBool("IsInAir", false);
+            _animator.SetFloat("YVelocity", 0f);
+        }
+        else if (IsOnWall())
+        {
+            currentJumpCount = jumpCount;
+            _animator.SetBool("IsGrounded", false);
+            _animator.SetBool("IsInAir", true);
+            _animator.SetFloat("YVelocity", 0f);
         }
 
+        if (!IsGrounded() && !IsOnWall())
+        {
+            _animator.SetBool("IsGrounded", false);
+            _animator.SetBool("IsInAir", true);
+        }
+
+        if (rb.linearVelocityY < 0.01f)
+        {
+            Fall();
+        }
+        else if (rb.linearVelocityY == 0f)
+        {
+            _animator.SetFloat("YVelocity", 0f);
+            
+        }
+        else if (rb.linearVelocityY > 0.01f)
+        {
+            Jump();
+        }
+
+            Flip();
+    }
+
+   
+
+    public void Move(InputAction.CallbackContext ctx)
+    {
+        horizontal = ctx.ReadValue<Vector2>().x;
+
+    }
+
+    public void Jump(InputAction.CallbackContext ctx)
+    {
+        if (!ctx.started)
+            return;
+
+        //ground jump
+        if (IsGrounded() && !isDashing && CanJump)
+        {
+            rb.linearVelocityY = jumpingPower;
+            _animator.SetBool("IsInAir", true);
+            _animator.SetBool("IsGrounded", false);
+            Jump();
+            
+        }
+        //wall jump
+        else if (IsOnWall() && !isDashing && CanJump)
+        {
+            rb.linearVelocityY = jumpingPower;
+            _animator.SetBool("IsGrounded", false);
+            _animator.SetBool("IsInAir", true);
+        }
+        //double jump
+        else if ((!IsGrounded() && !IsOnWall()) && !isDashing && CanJump)
+        {
+            currentJumpCount--;
+            //Debug.Log("-jump");
+            rb.linearVelocityY = jumpingPower;
+            _animator.SetBool("IsInAir", true);
+        }
+    }
+
+    public void Dash(InputAction.CallbackContext ctx)
+    {
+        if (!ctx.performed)
+            return;
 
         //dash
-        if (Input.GetKeyDown(KeyCode.LeftShift) && canDash && !isDashing)
+        if (canDash && !isDashing)
         {
 
             StartCoroutine(Dash());
         }
-        Flip();
     }
 
-
-   
     //flips sprite
     private float getDirection()
     {
         return sprite.flipX ? 1f : -1f;
+    }
+
+    private void Jump()
+    {
+        
+          _animator.SetFloat("YVelocity", 1);
+          
+        
+    }
+    private void Fall()
+    {
+        
+        
+          _animator.SetFloat("YVelocity", -1);
+          
+        
     }
 
     //dash coroutine
@@ -150,7 +214,7 @@ public class PlayerMovement : MonoBehaviour
 
             yield return null;
         }
- 
+
     }
 
     //controls the movement
@@ -164,7 +228,7 @@ public class PlayerMovement : MonoBehaviour
         if (IsGrounded())
         {
             rb.linearVelocityX = Mathf.Clamp(rb.linearVelocityX, -topGroundSpeed, topGroundSpeed);
-           
+
 
         }
         //when in air, this sets your velocity to the max value instantly with no friction
@@ -179,7 +243,7 @@ public class PlayerMovement : MonoBehaviour
     public bool IsGrounded()
     {
         return Physics2D.OverlapCircle(transform.position + (Vector3)groundCheckOffset, groundCheckRadius, groundLayer);
-        
+
     }
 
 
