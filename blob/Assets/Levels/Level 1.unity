@@ -266481,8 +266481,8 @@ Transform:
   m_GameObject: {fileID: 1763783969}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 10}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -0.078, y: 0.0467, z: 10}
+  m_LocalScale: {x: 1.2777296, y: 1.2667272, z: 1.2563}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3137685870516934179}
@@ -269038,7 +269038,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 615068996075549558, guid: 900422dc005fc84498603de4be9c8f0d, type: 3}
       propertyPath: moveSpeed
-      value: 6
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1265914424462452101, guid: 900422dc005fc84498603de4be9c8f0d, type: 3}
       propertyPath: m_LocalScale.x
@@ -270588,7 +270588,7 @@ Transform:
   m_GameObject: {fileID: 3746495373902291029}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.8933024, z: -10}
+  m_LocalPosition: {x: 0, y: 2.05, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -270692,7 +270692,7 @@ MonoBehaviour:
     CustomLookAtTarget: 0
   Lens:
     FieldOfView: 60
-    OrthographicSize: 4.5
+    OrthographicSize: 5.71
     NearClipPlane: 0.3
     FarClipPlane: 1000
     Dutch: 0
@@ -270982,7 +270982,7 @@ Transform:
   m_GameObject: {fileID: 4819768941316623858}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.8933024, z: -10}
+  m_LocalPosition: {x: 0, y: 2.05, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -271023,7 +271023,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 4.5
+  orthographic size: 5.71
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -271263,7 +271263,7 @@ Transform:
   m_GameObject: {fileID: 5892252633035717043}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.8933024, z: 0}
+  m_LocalPosition: {x: 0, y: 2.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
