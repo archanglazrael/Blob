@@ -86,7 +86,7 @@ public class PlayerMovement : MonoBehaviour
         {
             Fall();
         }
-        else if (rb.linearVelocityY == 0f)
+        else if (Mathf.Abs(rb.linearVelocityY) < 0.00001f)
         {
             _animator.SetFloat("YVelocity", 0f);
             
@@ -166,7 +166,6 @@ public class PlayerMovement : MonoBehaviour
     }
     private void Fall()
     {
-        
         
           _animator.SetFloat("YVelocity", -1);
           

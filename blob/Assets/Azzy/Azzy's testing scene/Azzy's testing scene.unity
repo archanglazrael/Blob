@@ -923,7 +923,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1405802625}
   - component: {fileID: 1405802624}
-  - component: {fileID: 1405802623}
+  - component: {fileID: 1405802626}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -931,19 +931,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1405802623
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1405802622}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d8d9ec772d65fdd4885e76819db7f712, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::JumpPad
-  fORCE: 20
 --- !u!61 &1405802624
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1005,6 +992,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1405802626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1405802622}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8d9ec772d65fdd4885e76819db7f712, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JumpPad
+  fORCE: 2e+10
 --- !u!1 &1624963809
 GameObject:
   m_ObjectHideFlags: 0
