@@ -173,7 +173,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: d560a48a01a8f0147b3376f8525e75dc, type: 2}
   - serializedVersion: 2
     m_RefCount: 1
-    m_Data: {fileID: 11400000, guid: f3c0cc84e4d124144845776c49b0e1ef, type: 2}
+    m_Data: {fileID: 11400000, guid: bb6daf79d5f4c1648adeabf553fcead6, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 1
@@ -202,6 +202,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: -8281876606463026111, guid: 0d4238da8c80d7b49b02ef5fc8d44f52, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 0}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 10
@@ -226,6 +229,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 10
     m_Data: {r: 1, g: 1, b: 1, a: 1}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {r: 0.8313316, g: 0.3772812, b: 0.5035289, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -317,7 +323,7 @@ GameObject:
   - component: {fileID: 865814363203049307}
   - component: {fileID: 7086288355026811744}
   m_Layer: 0
-  m_Name: forest
+  m_Name: ForestTilemap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -347,11 +353,11 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7268746677390467598}
   m_Enabled: 1
-  m_CellSize: {x: 0.32, y: 0.32, z: 0}
+  m_CellSize: {x: 1, y: 1, z: 0}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
---- !u!114 &5385597836668605836
+--- !u!114 &7564091943099549759
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
