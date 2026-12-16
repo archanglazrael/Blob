@@ -21,6 +21,7 @@ public class JumpPad : MonoBehaviour
             rb.AddForceY(fORCE, ForceMode2D.Impulse);
         }
         else
+        //this will never run, but if it did, itd be funny
         {
             DIE();
 
