@@ -20,6 +20,7 @@ public class OpenDaDoor : MonoBehaviour
         Col = GetComponent<BoxCollider2D>();
         crystal.enabled = false;
         Col.isTrigger = true;
+        
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -29,12 +30,21 @@ public class OpenDaDoor : MonoBehaviour
             DESTORYALLHUMANS();
             GotTheSpinnyThang();
         }
+
+        else
+        {
+            while (true)
+            {
+
+            }
+        }
     }
     private void DESTORYALLHUMANS()
     {   
-        Destroy(daDoor);
-        
-        
+        BoxCollider2D doorCol = daDoor.GetComponent<BoxCollider2D>();
+        SpriteRenderer doorSprite = daDoor.GetComponent<SpriteRenderer>();
+        doorCol.enabled = false;
+        doorSprite.enabled = false;
     }
     private void GotTheSpinnyThang()
     {
