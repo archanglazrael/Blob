@@ -40,11 +40,8 @@ public class OpenDaDoor : MonoBehaviour
         }
     }
     private void DESTORYALLHUMANS()
-    {   
-        BoxCollider2D doorCol = daDoor.GetComponent<BoxCollider2D>();
-        SpriteRenderer doorSprite = daDoor.GetComponent<SpriteRenderer>();
-        doorCol.enabled = false;
-        doorSprite.enabled = false;
+    {
+        Destroy(daDoor);
     }
     private void GotTheSpinnyThang()
     {
