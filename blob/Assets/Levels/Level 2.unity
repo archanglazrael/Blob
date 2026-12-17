@@ -660,6 +660,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &36857624
 SpriteRenderer:
   serializedVersion: 3
@@ -807,6 +808,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &41495782
 SpriteRenderer:
   serializedVersion: 3
@@ -977,6 +979,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &41719934
 SpriteRenderer:
   serializedVersion: 3
@@ -1124,6 +1127,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &56552281
 SpriteRenderer:
   serializedVersion: 3
@@ -1294,6 +1298,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &61232336
 SpriteRenderer:
   serializedVersion: 3
@@ -1441,6 +1446,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &69076283
 SpriteRenderer:
   serializedVersion: 3
@@ -1588,6 +1594,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &70552606
 SpriteRenderer:
   serializedVersion: 3
@@ -1758,6 +1765,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &80009160
 SpriteRenderer:
   serializedVersion: 3
@@ -1905,6 +1913,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &88531654
 SpriteRenderer:
   serializedVersion: 3
@@ -2075,6 +2084,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &89343573
 SpriteRenderer:
   serializedVersion: 3
@@ -2135,6 +2145,92 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &98733999
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 98734000}
+  - component: {fileID: 98734001}
+  m_Layer: 0
+  m_Name: Bleh (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &98734000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98733999}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 9.12, y: 10.71, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1830258165}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!60 &98734001
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 98733999}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 2.6726627, y: 7.975118}
+      - {x: 3.4107485, y: 17.600609}
+      - {x: -6.1970935, y: 18.213243}
+      - {x: -5.9125595, y: 28.930466}
+      - {x: -21.838737, y: 19.302837}
+      - {x: 2.6565757, y: -1.2082574}
+      - {x: 2.6569014, y: 0.45419544}
+  m_UseDelaunayMesh: 1
 --- !u!1 &99732937
 GameObject:
   m_ObjectHideFlags: 0
@@ -2245,6 +2341,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &99732942
 SpriteRenderer:
   serializedVersion: 3
@@ -2392,6 +2489,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &100596555
 SpriteRenderer:
   serializedVersion: 3
@@ -2539,6 +2637,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &101207105
 SpriteRenderer:
   serializedVersion: 3
@@ -2709,6 +2808,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &103357393
 SpriteRenderer:
   serializedVersion: 3
@@ -2879,6 +2979,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &108460040
 SpriteRenderer:
   serializedVersion: 3
@@ -3049,6 +3150,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &129072359
 SpriteRenderer:
   serializedVersion: 3
@@ -3196,6 +3298,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &144562019
 SpriteRenderer:
   serializedVersion: 3
@@ -3366,6 +3469,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &154209309
 SpriteRenderer:
   serializedVersion: 3
@@ -3536,6 +3640,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &159861248
 SpriteRenderer:
   serializedVersion: 3
@@ -3706,6 +3811,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &167223326
 SpriteRenderer:
   serializedVersion: 3
@@ -4020,6 +4126,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &186384171
 SpriteRenderer:
   serializedVersion: 3
@@ -4190,6 +4297,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &191224494
 SpriteRenderer:
   serializedVersion: 3
@@ -4360,6 +4468,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &192475511
 SpriteRenderer:
   serializedVersion: 3
@@ -4683,6 +4792,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &197500329
 SpriteRenderer:
   serializedVersion: 3
@@ -5159,6 +5269,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &213304129
 SpriteRenderer:
   serializedVersion: 3
@@ -5363,6 +5474,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &218826507
 SpriteRenderer:
   serializedVersion: 3
@@ -5510,6 +5622,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &222797927
 SpriteRenderer:
   serializedVersion: 3
@@ -5688,6 +5801,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &224823131
 SpriteRenderer:
   serializedVersion: 3
@@ -5835,6 +5949,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &229477086
 SpriteRenderer:
   serializedVersion: 3
@@ -5982,6 +6097,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &233066668
 SpriteRenderer:
   serializedVersion: 3
@@ -6268,6 +6384,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &235466757
 SpriteRenderer:
   serializedVersion: 3
@@ -54143,6 +54260,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &241119090
 SpriteRenderer:
   serializedVersion: 3
@@ -54313,6 +54431,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &241324822
 SpriteRenderer:
   serializedVersion: 3
@@ -54460,6 +54579,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &250248461
 SpriteRenderer:
   serializedVersion: 3
@@ -54607,6 +54727,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &252409034
 SpriteRenderer:
   serializedVersion: 3
@@ -54754,6 +54875,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &267797743
 SpriteRenderer:
   serializedVersion: 3
@@ -54901,6 +55023,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &273164195
 SpriteRenderer:
   serializedVersion: 3
@@ -55071,6 +55194,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &287317635
 SpriteRenderer:
   serializedVersion: 3
@@ -55203,6 +55327,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &291808662
 SpriteRenderer:
   serializedVersion: 3
@@ -55365,6 +55490,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &295858123
 SpriteRenderer:
   serializedVersion: 3
@@ -55512,6 +55638,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &297106249
 SpriteRenderer:
   serializedVersion: 3
@@ -55659,6 +55786,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &298194028
 SpriteRenderer:
   serializedVersion: 3
@@ -55811,6 +55939,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &307787987
 SpriteRenderer:
   serializedVersion: 3
@@ -55958,6 +56087,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &311057918
 SpriteRenderer:
   serializedVersion: 3
@@ -56420,6 +56550,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &393471583
 SpriteRenderer:
   serializedVersion: 3
@@ -56567,6 +56698,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &395055250
 SpriteRenderer:
   serializedVersion: 3
@@ -56714,6 +56846,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &406101878
 SpriteRenderer:
   serializedVersion: 3
@@ -56884,6 +57017,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &407201120
 SpriteRenderer:
   serializedVersion: 3
@@ -57031,6 +57165,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &409773728
 SpriteRenderer:
   serializedVersion: 3
@@ -57201,6 +57336,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &410747382
 SpriteRenderer:
   serializedVersion: 3
@@ -57371,6 +57507,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &415523069
 SpriteRenderer:
   serializedVersion: 3
@@ -57518,6 +57655,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &417877389
 SpriteRenderer:
   serializedVersion: 3
@@ -57665,6 +57803,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &425149008
 SpriteRenderer:
   serializedVersion: 3
@@ -57835,6 +57974,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &426767691
 SpriteRenderer:
   serializedVersion: 3
@@ -57982,6 +58122,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &437470794
 SpriteRenderer:
   serializedVersion: 3
@@ -58129,6 +58270,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &439789557
 SpriteRenderer:
   serializedVersion: 3
@@ -58240,6 +58382,10 @@ PrefabInstance:
     - target: {fileID: 1251327456467562108, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2317864059850447209, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
+      propertyPath: moveWithTransform
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4839995003841797959, guid: 56a52f040a3514547a3310bd9f9cd9c9, type: 3}
       propertyPath: m_LocalScale.x
@@ -58373,6 +58519,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &441329553
 SpriteRenderer:
   serializedVersion: 3
@@ -58543,6 +58690,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &446168645
 SpriteRenderer:
   serializedVersion: 3
@@ -58690,6 +58838,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &455291981
 SpriteRenderer:
   serializedVersion: 3
@@ -58837,6 +58986,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &466079579
 SpriteRenderer:
   serializedVersion: 3
@@ -58984,6 +59134,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &469477835
 SpriteRenderer:
   serializedVersion: 3
@@ -59131,6 +59282,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &471394900
 SpriteRenderer:
   serializedVersion: 3
@@ -59263,6 +59415,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &472721548
 SpriteRenderer:
   serializedVersion: 3
@@ -59448,6 +59601,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &478838881
 SpriteRenderer:
   serializedVersion: 3
@@ -59595,6 +59749,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &479870113
 SpriteRenderer:
   serializedVersion: 3
@@ -59742,6 +59897,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &480491983
 SpriteRenderer:
   serializedVersion: 3
@@ -59912,6 +60068,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &498023696
 SpriteRenderer:
   serializedVersion: 3
@@ -60105,6 +60262,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &504130659
 SpriteRenderer:
   serializedVersion: 3
@@ -60451,6 +60609,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &507794586
 SpriteRenderer:
   serializedVersion: 3
@@ -60598,6 +60757,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &512661159
 SpriteRenderer:
   serializedVersion: 3
@@ -60745,6 +60905,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &513626398
 SpriteRenderer:
   serializedVersion: 3
@@ -61096,6 +61257,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &533001082
 SpriteRenderer:
   serializedVersion: 3
@@ -61243,6 +61405,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &539799364
 SpriteRenderer:
   serializedVersion: 3
@@ -61413,6 +61576,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &544728011
 SpriteRenderer:
   serializedVersion: 3
@@ -61583,6 +61747,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &551873523
 SpriteRenderer:
   serializedVersion: 3
@@ -61753,6 +61918,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &552206200
 SpriteRenderer:
   serializedVersion: 3
@@ -61923,6 +62089,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &563492371
 SpriteRenderer:
   serializedVersion: 3
@@ -62093,6 +62260,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &567835932
 SpriteRenderer:
   serializedVersion: 3
@@ -62240,6 +62408,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &579727985
 SpriteRenderer:
   serializedVersion: 3
@@ -62410,6 +62579,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &581079278
 SpriteRenderer:
   serializedVersion: 3
@@ -62557,6 +62727,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &585367362
 SpriteRenderer:
   serializedVersion: 3
@@ -62704,6 +62875,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &588419827
 SpriteRenderer:
   serializedVersion: 3
@@ -62879,6 +63051,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &620968289
 SpriteRenderer:
   serializedVersion: 3
@@ -63026,6 +63199,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &625745952
 SpriteRenderer:
   serializedVersion: 3
@@ -63196,6 +63370,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &628577159
 SpriteRenderer:
   serializedVersion: 3
@@ -63366,6 +63541,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &629158469
 SpriteRenderer:
   serializedVersion: 3
@@ -63513,6 +63689,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &643462390
 SpriteRenderer:
   serializedVersion: 3
@@ -63660,6 +63837,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &644324362
 SpriteRenderer:
   serializedVersion: 3
@@ -63807,6 +63985,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &649302805
 SpriteRenderer:
   serializedVersion: 3
@@ -63977,6 +64156,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &649625549
 SpriteRenderer:
   serializedVersion: 3
@@ -64124,6 +64304,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &655470986
 SpriteRenderer:
   serializedVersion: 3
@@ -64271,6 +64452,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &656357375
 SpriteRenderer:
   serializedVersion: 3
@@ -64418,6 +64600,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &661353170
 SpriteRenderer:
   serializedVersion: 3
@@ -64895,6 +65078,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &681422744
 SpriteRenderer:
   serializedVersion: 3
@@ -65042,6 +65226,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &682050761
 SpriteRenderer:
   serializedVersion: 3
@@ -65212,6 +65397,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &683612264
 SpriteRenderer:
   serializedVersion: 3
@@ -65382,6 +65568,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &685845030
 SpriteRenderer:
   serializedVersion: 3
@@ -65691,6 +65878,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &720281596
 SpriteRenderer:
   serializedVersion: 3
@@ -65838,6 +66026,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &721695345
 SpriteRenderer:
   serializedVersion: 3
@@ -65985,6 +66174,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &722680394
 SpriteRenderer:
   serializedVersion: 3
@@ -66155,6 +66345,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &743279689
 SpriteRenderer:
   serializedVersion: 3
@@ -66302,6 +66493,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &745463218
 SpriteRenderer:
   serializedVersion: 3
@@ -66449,6 +66641,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &750540648
 SpriteRenderer:
   serializedVersion: 3
@@ -66619,6 +66812,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &752545525
 SpriteRenderer:
   serializedVersion: 3
@@ -66928,6 +67122,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &765885289
 SpriteRenderer:
   serializedVersion: 3
@@ -67390,6 +67585,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &777423722
 SpriteRenderer:
   serializedVersion: 3
@@ -67537,6 +67733,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &778681878
 SpriteRenderer:
   serializedVersion: 3
@@ -67684,6 +67881,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &788486308
 SpriteRenderer:
   serializedVersion: 3
@@ -67831,6 +68029,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &790917049
 SpriteRenderer:
   serializedVersion: 3
@@ -68165,6 +68364,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &803838970
 SpriteRenderer:
   serializedVersion: 3
@@ -68312,6 +68512,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &818697913
 SpriteRenderer:
   serializedVersion: 3
@@ -68482,6 +68683,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &841291541
 SpriteRenderer:
   serializedVersion: 3
@@ -68629,6 +68831,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &843007728
 SpriteRenderer:
   serializedVersion: 3
@@ -68776,6 +68979,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &844618279
 SpriteRenderer:
   serializedVersion: 3
@@ -68914,7 +69118,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fcce10d14cfc19247a14f15147ce9179, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OpenDaDoor
-  door: {fileID: 0}
+  door: {fileID: 1929457376}
   daDoor: {fileID: 977290006}
   crystal: {fileID: 793799943}
 --- !u!95 &845922110
@@ -69101,6 +69305,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &847797841
 SpriteRenderer:
   serializedVersion: 3
@@ -69271,6 +69476,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &851041625
 SpriteRenderer:
   serializedVersion: 3
@@ -69580,6 +69786,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &857192650
 SpriteRenderer:
   serializedVersion: 3
@@ -69727,6 +69934,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &864466578
 SpriteRenderer:
   serializedVersion: 3
@@ -70190,6 +70398,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &876560325
 SpriteRenderer:
   serializedVersion: 3
@@ -70360,6 +70569,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &886694843
 SpriteRenderer:
   serializedVersion: 3
@@ -70512,6 +70722,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &894674691
 SpriteRenderer:
   serializedVersion: 3
@@ -70682,6 +70893,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &899293578
 SpriteRenderer:
   serializedVersion: 3
@@ -70991,6 +71203,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &904688544
 SpriteRenderer:
   serializedVersion: 3
@@ -71138,6 +71351,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &914362458
 SpriteRenderer:
   serializedVersion: 3
@@ -71308,6 +71522,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &916107095
 SpriteRenderer:
   serializedVersion: 3
@@ -71455,6 +71670,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &916270131
 SpriteRenderer:
   serializedVersion: 3
@@ -71954,6 +72170,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &927986677
 SpriteRenderer:
   serializedVersion: 3
@@ -72101,6 +72318,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &932882989
 SpriteRenderer:
   serializedVersion: 3
@@ -72271,6 +72489,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &933089489
 SpriteRenderer:
   serializedVersion: 3
@@ -72441,6 +72660,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &937873414
 SpriteRenderer:
   serializedVersion: 3
@@ -72611,6 +72831,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &939329373
 SpriteRenderer:
   serializedVersion: 3
@@ -72781,6 +73002,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &950811092
 SpriteRenderer:
   serializedVersion: 3
@@ -72951,6 +73173,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &975889577
 SpriteRenderer:
   serializedVersion: 3
@@ -73163,6 +73386,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &984679504
 SpriteRenderer:
   serializedVersion: 3
@@ -73333,6 +73557,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &985694857
 SpriteRenderer:
   serializedVersion: 3
@@ -73503,6 +73728,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &990277398
 SpriteRenderer:
   serializedVersion: 3
@@ -73826,6 +74052,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &999772979
 SpriteRenderer:
   serializedVersion: 3
@@ -74018,6 +74245,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1001510432
 SpriteRenderer:
   serializedVersion: 3
@@ -74188,6 +74416,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1018133978
 SpriteRenderer:
   serializedVersion: 3
@@ -74335,6 +74564,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1038400510
 SpriteRenderer:
   serializedVersion: 3
@@ -209276,7 +209506,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 13393
+    m_RefCount: 13311
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -209389,6 +209619,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1044473990
 SpriteRenderer:
   serializedVersion: 3
@@ -209559,6 +209790,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1058949348
 SpriteRenderer:
   serializedVersion: 3
@@ -209882,6 +210114,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1074839047
 SpriteRenderer:
   serializedVersion: 3
@@ -210029,6 +210262,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1089104320
 SpriteRenderer:
   serializedVersion: 3
@@ -210375,6 +210609,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1109276867
 SpriteRenderer:
   serializedVersion: 3
@@ -210545,6 +210780,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1109764486
 SpriteRenderer:
   serializedVersion: 3
@@ -210715,6 +210951,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1126556948
 SpriteRenderer:
   serializedVersion: 3
@@ -210862,6 +211099,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1141025993
 SpriteRenderer:
   serializedVersion: 3
@@ -211009,6 +211247,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1144351552
 SpriteRenderer:
   serializedVersion: 3
@@ -211156,6 +211395,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1145822588
 SpriteRenderer:
   serializedVersion: 3
@@ -211456,6 +211696,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1159573674
 SpriteRenderer:
   serializedVersion: 3
@@ -211626,6 +211867,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1168274996
 SpriteRenderer:
   serializedVersion: 3
@@ -211773,6 +212015,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1169328497
 SpriteRenderer:
   serializedVersion: 3
@@ -211943,6 +212186,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1175717936
 SpriteRenderer:
   serializedVersion: 3
@@ -212090,6 +212334,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1183519976
 SpriteRenderer:
   serializedVersion: 3
@@ -212237,6 +212482,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1184240004
 SpriteRenderer:
   serializedVersion: 3
@@ -212384,6 +212630,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1191491271
 SpriteRenderer:
   serializedVersion: 3
@@ -212531,6 +212778,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1194253676
 SpriteRenderer:
   serializedVersion: 3
@@ -212678,6 +212926,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1198310873
 SpriteRenderer:
   serializedVersion: 3
@@ -212825,6 +213074,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1199827522
 SpriteRenderer:
   serializedVersion: 3
@@ -212972,6 +213222,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1201831350
 SpriteRenderer:
   serializedVersion: 3
@@ -213119,6 +213370,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1208042635
 SpriteRenderer:
   serializedVersion: 3
@@ -213289,6 +213541,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1209745369
 SpriteRenderer:
   serializedVersion: 3
@@ -213436,6 +213689,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1214267245
 SpriteRenderer:
   serializedVersion: 3
@@ -213606,6 +213860,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1216677676
 SpriteRenderer:
   serializedVersion: 3
@@ -213906,6 +214161,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1226051419
 SpriteRenderer:
   serializedVersion: 3
@@ -214053,6 +214309,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1229870048
 SpriteRenderer:
   serializedVersion: 3
@@ -214223,6 +214480,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1241107455
 SpriteRenderer:
   serializedVersion: 3
@@ -214370,6 +214628,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1241112717
 SpriteRenderer:
   serializedVersion: 3
@@ -214517,6 +214776,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1256353103
 SpriteRenderer:
   serializedVersion: 3
@@ -214687,6 +214947,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1258431922
 SpriteRenderer:
   serializedVersion: 3
@@ -214834,6 +215095,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1262725610
 SpriteRenderer:
   serializedVersion: 3
@@ -214981,6 +215243,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1269673941
 SpriteRenderer:
   serializedVersion: 3
@@ -215151,6 +215414,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1274068530
 SpriteRenderer:
   serializedVersion: 3
@@ -215321,6 +215585,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1277366597
 SpriteRenderer:
   serializedVersion: 3
@@ -215468,6 +215733,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1280851888
 SpriteRenderer:
   serializedVersion: 3
@@ -215638,6 +215904,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1286737207
 SpriteRenderer:
   serializedVersion: 3
@@ -215785,6 +216052,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1296083865
 SpriteRenderer:
   serializedVersion: 3
@@ -215932,6 +216200,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1298932884
 SpriteRenderer:
   serializedVersion: 3
@@ -216102,6 +216371,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1316371085
 SpriteRenderer:
   serializedVersion: 3
@@ -216448,6 +216718,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1329574660
 SpriteRenderer:
   serializedVersion: 3
@@ -216623,6 +216894,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1336561125
 SpriteRenderer:
   serializedVersion: 3
@@ -216770,6 +217042,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1338906709
 SpriteRenderer:
   serializedVersion: 3
@@ -216940,6 +217213,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1345137471
 SpriteRenderer:
   serializedVersion: 3
@@ -217110,6 +217384,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1348646889
 SpriteRenderer:
   serializedVersion: 3
@@ -217477,6 +217752,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1350937980
 SpriteRenderer:
   serializedVersion: 3
@@ -217647,6 +217923,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1358793573
 SpriteRenderer:
   serializedVersion: 3
@@ -217794,6 +218071,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1368430852
 SpriteRenderer:
   serializedVersion: 3
@@ -217964,6 +218242,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1368988642
 SpriteRenderer:
   serializedVersion: 3
@@ -218310,6 +218589,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1374588074
 SpriteRenderer:
   serializedVersion: 3
@@ -218480,6 +218760,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1382369312
 SpriteRenderer:
   serializedVersion: 3
@@ -218650,6 +218931,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1389315861
 SpriteRenderer:
   serializedVersion: 3
@@ -218820,6 +219102,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1389847182
 SpriteRenderer:
   serializedVersion: 3
@@ -218967,6 +219250,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1389959762
 SpriteRenderer:
   serializedVersion: 3
@@ -219114,6 +219398,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1396412117
 SpriteRenderer:
   serializedVersion: 3
@@ -219284,6 +219569,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1397014198
 SpriteRenderer:
   serializedVersion: 3
@@ -219630,6 +219916,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1399484751
 SpriteRenderer:
   serializedVersion: 3
@@ -219777,6 +220064,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1416823343
 SpriteRenderer:
   serializedVersion: 3
@@ -219947,6 +220235,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1418592458
 SpriteRenderer:
   serializedVersion: 3
@@ -220094,6 +220383,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1419655162
 SpriteRenderer:
   serializedVersion: 3
@@ -220264,6 +220554,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1424860615
 SpriteRenderer:
   serializedVersion: 3
@@ -220411,6 +220702,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1428553721
 SpriteRenderer:
   serializedVersion: 3
@@ -220734,6 +221026,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1444794452
 SpriteRenderer:
   serializedVersion: 3
@@ -220794,6 +221087,90 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1459013277
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1459013278}
+  - component: {fileID: 1459013279}
+  m_Layer: 0
+  m_Name: Bleh
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1459013278
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1459013277}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 16.51, y: -16.35, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1830258165}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!60 &1459013279
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1459013277}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 3.4479847, y: 6.5167766}
+      - {x: -0.6969939, y: 0.39975336}
+      - {x: -0.6059317, y: -1.3897303}
+      - {x: 2.6565757, y: -1.2082574}
+      - {x: 2.6569014, y: 0.45419544}
+  m_UseDelaunayMesh: 1
 --- !u!1 &1466820448
 GameObject:
   m_ObjectHideFlags: 0
@@ -221080,6 +221457,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1469797678
 SpriteRenderer:
   serializedVersion: 3
@@ -221227,6 +221605,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1482237741
 SpriteRenderer:
   serializedVersion: 3
@@ -221397,6 +221776,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1486404863
 SpriteRenderer:
   serializedVersion: 3
@@ -221697,6 +222077,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1491352667
 SpriteRenderer:
   serializedVersion: 3
@@ -221844,6 +222225,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1491950770
 SpriteRenderer:
   serializedVersion: 3
@@ -222014,6 +222396,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1505569619
 SpriteRenderer:
   serializedVersion: 3
@@ -222161,6 +222544,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1513144151
 SpriteRenderer:
   serializedVersion: 3
@@ -222308,6 +222692,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1515394304
 SpriteRenderer:
   serializedVersion: 3
@@ -222478,6 +222863,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1521068739
 SpriteRenderer:
   serializedVersion: 3
@@ -222977,6 +223363,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1554910206
 SpriteRenderer:
   serializedVersion: 3
@@ -223124,6 +223511,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1555724228
 SpriteRenderer:
   serializedVersion: 3
@@ -223539,6 +223927,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1564666987
 SpriteRenderer:
   serializedVersion: 3
@@ -223686,6 +224075,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1570687531
 SpriteRenderer:
   serializedVersion: 3
@@ -223833,6 +224223,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1578790727
 SpriteRenderer:
   serializedVersion: 3
@@ -223980,6 +224371,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1581212626
 SpriteRenderer:
   serializedVersion: 3
@@ -224150,6 +224542,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1581486100
 SpriteRenderer:
   serializedVersion: 3
@@ -224297,6 +224690,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1584020168
 SpriteRenderer:
   serializedVersion: 3
@@ -224467,6 +224861,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1597585664
 SpriteRenderer:
   serializedVersion: 3
@@ -224614,6 +225009,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1604423810
 SpriteRenderer:
   serializedVersion: 3
@@ -224761,6 +225157,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1605662263
 SpriteRenderer:
   serializedVersion: 3
@@ -224908,6 +225305,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1622889813
 SpriteRenderer:
   serializedVersion: 3
@@ -225055,6 +225453,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1623257174
 SpriteRenderer:
   serializedVersion: 3
@@ -225202,6 +225601,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1624417202
 SpriteRenderer:
   serializedVersion: 3
@@ -225372,6 +225772,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1625936000
 SpriteRenderer:
   serializedVersion: 3
@@ -225519,6 +225920,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1646950240
 SpriteRenderer:
   serializedVersion: 3
@@ -225671,6 +226073,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1666568166
 SpriteRenderer:
   serializedVersion: 3
@@ -225818,6 +226221,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1670463861
 SpriteRenderer:
   serializedVersion: 3
@@ -225988,6 +226392,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1672456257
 SpriteRenderer:
   serializedVersion: 3
@@ -226135,6 +226540,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1674545401
 SpriteRenderer:
   serializedVersion: 3
@@ -226657,6 +227063,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1694381522
 SpriteRenderer:
   serializedVersion: 3
@@ -226804,6 +227211,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1695669254
 SpriteRenderer:
   serializedVersion: 3
@@ -226979,6 +227387,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1701819677
 SpriteRenderer:
   serializedVersion: 3
@@ -227302,6 +227711,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1706344881
 SpriteRenderer:
   serializedVersion: 3
@@ -227477,6 +227887,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1718021127
 SpriteRenderer:
   serializedVersion: 3
@@ -227629,6 +228040,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1742208124
 SpriteRenderer:
   serializedVersion: 3
@@ -227799,6 +228211,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1751856024
 SpriteRenderer:
   serializedVersion: 3
@@ -228145,6 +228558,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1762676202
 SpriteRenderer:
   serializedVersion: 3
@@ -228359,6 +228773,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1767200762
 SpriteRenderer:
   serializedVersion: 3
@@ -228506,6 +228921,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1771722277
 SpriteRenderer:
   serializedVersion: 3
@@ -228653,6 +229069,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1780453084
 SpriteRenderer:
   serializedVersion: 3
@@ -228800,6 +229217,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1782964385
 SpriteRenderer:
   serializedVersion: 3
@@ -228970,6 +229388,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1786015311
 SpriteRenderer:
   serializedVersion: 3
@@ -229140,6 +229559,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1788143032
 SpriteRenderer:
   serializedVersion: 3
@@ -229310,6 +229730,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1799644436
 SpriteRenderer:
   serializedVersion: 3
@@ -229480,6 +229901,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1810102513
 SpriteRenderer:
   serializedVersion: 3
@@ -229627,6 +230049,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1810820569
 SpriteRenderer:
   serializedVersion: 3
@@ -229797,6 +230220,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1815006815
 SpriteRenderer:
   serializedVersion: 3
@@ -229944,6 +230368,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1817498247
 SpriteRenderer:
   serializedVersion: 3
@@ -230091,6 +230516,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1822568281
 SpriteRenderer:
   serializedVersion: 3
@@ -230238,6 +230664,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1826025975
 SpriteRenderer:
   serializedVersion: 3
@@ -230385,6 +230812,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1826165089
 SpriteRenderer:
   serializedVersion: 3
@@ -230445,6 +230873,39 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1830258164
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1830258165}
+  m_Layer: 0
+  m_Name: AntI-Shortcut
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1830258165
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1830258164}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 15.10394, y: 9.78347, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1459013278}
+  - {fileID: 98734000}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1839613234
 GameObject:
   m_ObjectHideFlags: 0
@@ -230532,6 +230993,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1839613238
 SpriteRenderer:
   serializedVersion: 3
@@ -230679,6 +231141,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1846158512
 SpriteRenderer:
   serializedVersion: 3
@@ -230849,6 +231312,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1847402302
 SpriteRenderer:
   serializedVersion: 3
@@ -230996,6 +231460,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1849291716
 SpriteRenderer:
   serializedVersion: 3
@@ -231143,6 +231608,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1856035226
 SpriteRenderer:
   serializedVersion: 3
@@ -231355,6 +231821,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1867499635
 SpriteRenderer:
   serializedVersion: 3
@@ -231502,6 +231969,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1870189393
 SpriteRenderer:
   serializedVersion: 3
@@ -231649,6 +232117,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1875584710
 SpriteRenderer:
   serializedVersion: 3
@@ -231796,6 +232265,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1875611649
 SpriteRenderer:
   serializedVersion: 3
@@ -231943,6 +232413,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1879555416
 SpriteRenderer:
   serializedVersion: 3
@@ -232113,6 +232584,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1893440432
 SpriteRenderer:
   serializedVersion: 3
@@ -232283,6 +232755,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1895797996
 SpriteRenderer:
   serializedVersion: 3
@@ -232430,6 +232903,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1928401217
 SpriteRenderer:
   serializedVersion: 3
@@ -232739,6 +233213,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1934648343
 SpriteRenderer:
   serializedVersion: 3
@@ -232886,6 +233361,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1937816130
 SpriteRenderer:
   serializedVersion: 3
@@ -233061,6 +233537,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1939317878
 SpriteRenderer:
   serializedVersion: 3
@@ -233208,6 +233685,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1942743697
 SpriteRenderer:
   serializedVersion: 3
@@ -233355,6 +233833,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1957730147
 SpriteRenderer:
   serializedVersion: 3
@@ -233502,6 +233981,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1961500977
 SpriteRenderer:
   serializedVersion: 3
@@ -233649,6 +234129,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1965622246
 SpriteRenderer:
   serializedVersion: 3
@@ -233796,6 +234277,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1967659325
 SpriteRenderer:
   serializedVersion: 3
@@ -234142,6 +234624,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1980286029
 SpriteRenderer:
   serializedVersion: 3
@@ -234312,6 +234795,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1985392477
 SpriteRenderer:
   serializedVersion: 3
@@ -234482,6 +234966,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1994647846
 SpriteRenderer:
   serializedVersion: 3
@@ -234629,6 +235114,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 6383682407668630744}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &1996492727
 SpriteRenderer:
   serializedVersion: 3
@@ -234776,6 +235262,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2007857583
 SpriteRenderer:
   serializedVersion: 3
@@ -234946,6 +235433,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2026135883
 SpriteRenderer:
   serializedVersion: 3
@@ -235269,6 +235757,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2027678346
 SpriteRenderer:
   serializedVersion: 3
@@ -235416,6 +235905,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2043420664
 SpriteRenderer:
   serializedVersion: 3
@@ -235762,6 +236252,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2057301127
 SpriteRenderer:
   serializedVersion: 3
@@ -235909,6 +236400,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2058315570
 SpriteRenderer:
   serializedVersion: 3
@@ -236056,6 +236548,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2070723396
 SpriteRenderer:
   serializedVersion: 3
@@ -236226,6 +236719,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2072781566
 SpriteRenderer:
   serializedVersion: 3
@@ -236396,6 +236890,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2077760983
 SpriteRenderer:
   serializedVersion: 3
@@ -236566,6 +237061,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2081623933
 SpriteRenderer:
   serializedVersion: 3
@@ -236736,6 +237232,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2090634728
 SpriteRenderer:
   serializedVersion: 3
@@ -236906,6 +237403,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2098546406
 SpriteRenderer:
   serializedVersion: 3
@@ -237053,6 +237551,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2102939815
 SpriteRenderer:
   serializedVersion: 3
@@ -237200,6 +237699,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2109590248
 SpriteRenderer:
   serializedVersion: 3
@@ -237370,6 +237870,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2120403008
 SpriteRenderer:
   serializedVersion: 3
@@ -237540,6 +238041,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2134250894
 SpriteRenderer:
   serializedVersion: 3
@@ -237710,6 +238212,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1859137914}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2137940406
 SpriteRenderer:
   serializedVersion: 3
@@ -237880,6 +238383,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 222952726}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2138595041
 SpriteRenderer:
   serializedVersion: 3
@@ -238027,6 +238531,7 @@ MonoBehaviour:
   respawnPoint: {fileID: 1763782359}
   afterDeathCooldown: 1
   DIE: {fileID: 596026734}
+  originalGravity: 0
 --- !u!212 &2139691665
 SpriteRenderer:
   serializedVersion: 3
@@ -238134,3 +238639,4 @@ SceneRoots:
   - {fileID: 1563110537}
   - {fileID: 1764886988}
   - {fileID: 845922112}
+  - {fileID: 1830258165}
