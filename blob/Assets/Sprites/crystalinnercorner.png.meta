@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 20fc5763d67cc7b4f885f02cf26bff64
+guid: 551e9ea50fb5a3d4a80c1dc7a087ae44
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3932772913814956511
-    second: city rubble (1)_0
+      213: -4971379011971117025
+    second: crystalinnercorner_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -46,12 +46,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -126,13 +126,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: city rubble (1)_0
+      name: crystalinnercorner_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 9
-        width: 1280
-        height: 631
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fd9e73ed024049630800000000000000
-      internalID: 3932772913814956511
+      spriteID: f1011abc02d120bb0800000000000000
+      internalID: -4971379011971117025
       vertices: []
       indices: 
       edges: []
@@ -151,7 +151,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      city rubble (1)_0: 3932772913814956511
+      crystalinnercorner_0: -4971379011971117025
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
