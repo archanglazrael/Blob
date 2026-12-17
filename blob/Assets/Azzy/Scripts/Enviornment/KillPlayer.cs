@@ -1,6 +1,6 @@
+using System;
 using System.Collections;
-using Unity.VisualScripting;
-using UnityEditor.SettingsManagement;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class KillPlayer : MonoBehaviour
@@ -33,30 +33,59 @@ public class KillPlayer : MonoBehaviour
         }
     }
 
+
     
 
     IEnumerator Dies(SpriteRenderer dietSprite, Rigidbody2D rb, BoxCollider2D playerCol, PlayerMovement moveent)
     {
-        Vector2 DeathPos = player.transform.position;
-        DIE.gameObject.transform.position = DeathPos;
-        
-        dietSprite.enabled = false;
-        moveent.enabled = false;
-        rb.gravityScale = 0;
-        moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityX = 0;
-        moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityY = 0;
-        playerCol.gameObject.GetComponent<BoxCollider2D>().enabled = false;
-        
-        
-        DIE.Play(); 
-        
-       
-        yield return new WaitForSeconds(afterDeathCooldown);
-        player.transform.position = respawnPoint.position;
-        playerCol.enabled = true;
-        rb.gravityScale = originalGravity;
-        Debug.Log("Reset");
-        dietSprite.enabled = true;
-        moveent.enabled = true;
+        if (!moveent.isDashing)
+        {
+            Vector2 DeathPos = player.transform.position;
+            DIE.gameObject.transform.position = DeathPos;
+
+            dietSprite.enabled = false;
+            moveent.enabled = false;
+            rb.bodyType = RigidbodyType2D.Static;
+            moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityX = 0;
+            moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityY = 0;
+            playerCol.gameObject.GetComponent<BoxCollider2D>().enabled = false;
+
+
+            DIE.Play();
+
+
+            yield return new WaitForSeconds(afterDeathCooldown);
+            player.transform.position = respawnPoint.position;
+            playerCol.enabled = true;
+            rb.bodyType = RigidbodyType2D.Dynamic;
+            Debug.Log("Reset");
+            dietSprite.enabled = true;
+            moveent.enabled = true;
+        }
+        else
+        {
+            yield return new WaitUntil(() => !moveent.isDashing);
+            Vector2 DeathPos = player.transform.position;
+            DIE.gameObject.transform.position = DeathPos;
+
+            dietSprite.enabled = false;
+            moveent.enabled = false;
+            rb.bodyType = RigidbodyType2D.Static;
+            moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityX = 0;
+            moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityY = 0;
+            playerCol.gameObject.GetComponent<BoxCollider2D>().enabled = false;
+
+
+            DIE.Play();
+
+
+            yield return new WaitForSeconds(afterDeathCooldown);
+            player.transform.position = respawnPoint.position;
+            playerCol.enabled = true;
+            rb.bodyType = RigidbodyType2D.Dynamic;
+            Debug.Log("Reset");
+            dietSprite.enabled = true;
+            moveent.enabled = true;
+        }
     }
 }

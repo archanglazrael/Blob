@@ -30,7 +30,7 @@ public class PlayerMovement : MonoBehaviour
     //[SerializeField] public int dashCharges = 1;
     private Animator _animator;
     private bool canDash = true;
-    private bool isDashing = false;
+    public bool isDashing = false;
     private Rigidbody2D rb;
     private SpriteRenderer sprite;
     [Header("Ground Check")]
