@@ -9,7 +9,13 @@ public class KillPlayer : MonoBehaviour
     public Transform respawnPoint;
     public float afterDeathCooldown = 1f;
     public ParticleSystem DIE;
-    
+    public float originalGravity;
+
+    private void Awake()
+    {
+        Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
+        originalGravity = rb.gravityScale;
+    }
 
     private void OnCollisionEnter2D(Collision2D other)
     {
@@ -33,13 +39,14 @@ public class KillPlayer : MonoBehaviour
     {
         Vector2 DeathPos = player.transform.position;
         DIE.gameObject.transform.position = DeathPos;
-        float originalGravity = rb.gravityScale;
+        
         dietSprite.enabled = false;
         moveent.enabled = false;
+        rb.gravityScale = 0;
         moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityX = 0;
         moveent.gameObject.GetComponent<Rigidbody2D>().linearVelocityY = 0;
         playerCol.gameObject.GetComponent<BoxCollider2D>().enabled = false;
-        rb.gravityScale = 0;
+        
         
         DIE.Play(); 
         
@@ -48,6 +55,7 @@ public class KillPlayer : MonoBehaviour
         player.transform.position = respawnPoint.position;
         playerCol.enabled = true;
         rb.gravityScale = originalGravity;
+        Debug.Log("Reset");
         dietSprite.enabled = true;
         moveent.enabled = true;
     }
